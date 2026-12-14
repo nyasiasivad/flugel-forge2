@@ -1,0 +1,10 @@
+{
+  "type": "apoli:action_over_time",
+  "interval": 20,
+  "entity_action": {
+    "type": "apoli:execute_command",
+    "command": "effect give @s flugel:winged 3 0 true"
+  },
+  "name": "Wings and Halo",
+  "description": "Angel wings and a glowing halo mark you as a being of the sky."
+}
